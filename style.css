@@ -1,0 +1,24 @@
+:root{color-scheme:light;--plane:#f9f9f9;--surface:#fff;--ink:#191919;--ink2:#666;--grid:#e7e7e7;--axis:#c2c2c2;--ring:rgba(11,11,11,.1);
+--s1:#257de0;--s2:#f47230;--s3:#00b894;--s4:#f2a600;--s5:#ee7fac;--s6:#008a17;--s7:#6a4ce2;--good:#0aac23;--warn:#fbb315;--crit:#dc3c3d;--track:#cce3fd}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--plane:#0b0b0b;--surface:#191919;--ink:#efefef;--ink2:#9c9c9c;--grid:#303030;--axis:#474747;--ring:rgba(255,255,255,.1);
+--s1:#338ced;--s2:#e76624;--s3:#00a888;--s4:#d28e05;--s5:#e24d8b;--s6:#0aac23;--s7:#9887ef;--track:#0e3d7e}}
+*{box-sizing:border-box}body{margin:0;background:var(--plane);color:var(--ink);font:14px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+header{background:var(--surface);border-bottom:1px solid var(--grid);padding:12px 24px 0}header .top{display:flex;gap:12px;align-items:center;justify-content:space-between}
+h1{font-size:17px;margin:0}h2{font-size:15px;margin:0 0 2px}p{margin:0}.sub{color:var(--ink2);font-size:13px}
+nav{display:flex;gap:2px;margin-top:8px;overflow-x:auto}nav button{border:0;background:none;padding:8px 12px;color:var(--ink2);border-bottom:2px solid transparent;border-radius:0;white-space:nowrap}
+nav button[aria-current=page]{color:var(--ink);border-color:var(--s1);font-weight:600}
+button,select,input{font:inherit;color:inherit;background:var(--surface);border:1px solid var(--axis);border-radius:6px;padding:6px 10px}button{cursor:pointer}
+button.main{background:#2370cd;border-color:#2370cd;color:#fff}:focus-visible{outline:2px solid var(--s1);outline-offset:1px}
+main{max-width:1240px;margin:0 auto;padding:16px 24px 64px;display:grid;gap:16px;min-width:0}.filters{display:flex;flex-wrap:wrap;gap:8px}.filters select{max-width:210px}
+.card{background:var(--surface);border:1px solid var(--ring);border-radius:10px;padding:16px;min-width:0}.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(340px,100%),1fr));gap:16px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:16px}.finding p,.sub{white-space:normal}.tile b{display:block;font-size:26px;font-weight:600;line-height:1.25}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}th{font-weight:500;color:var(--ink2);text-align:left;white-space:nowrap}
+th,td{padding:7px 12px 7px 0;border-bottom:1px solid var(--grid);vertical-align:top;white-space:nowrap}.wide{grid-template-columns:repeat(auto-fit,minmax(min(500px,100%),1fr))}.n{text-align:right;white-space:nowrap}.prompt{white-space:pre-wrap;overflow-wrap:anywhere;max-width:560px}
+.bar{height:10px;border-radius:0 4px 4px 0;background:var(--s1);min-width:2px}.meter{height:8px;border-radius:4px;background:var(--track);overflow:hidden;min-width:110px}.meter i{display:block;height:100%;background:var(--s1)}
+.meter i.warn{background:var(--warn)}.meter i.crit{background:var(--crit)}.seg{display:flex;gap:2px;height:20px;margin:6px 0}.seg i{border-radius:3px;min-width:2px}
+.legend{display:flex;flex-wrap:wrap;gap:4px 16px;margin:8px 0;font-size:13px;color:var(--ink2)}.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px}
+.tag{display:inline-block;font-size:12px;border:1px solid var(--axis);border-radius:4px;padding:0 5px;color:var(--ink2);white-space:nowrap}.note{border-left:3px solid var(--warn);padding-left:10px}.err{color:var(--crit)}
+svg{display:block;width:100%;height:auto;overflow:visible}svg text{fill:var(--ink2);font-size:11px;font-variant-numeric:tabular-nums}
+#tip{position:fixed;pointer-events:none;z-index:9;background:var(--surface);border:1px solid var(--axis);border-radius:6px;padding:8px 10px;font-size:13px;box-shadow:0 4px 16px rgba(0,0,0,.15);max-width:280px;display:none;white-space:pre-line}
+form{display:flex;flex-wrap:wrap;gap:8px;align-items:end;margin-top:10px}label{display:grid;gap:2px;font-size:13px;color:var(--ink2)}.login{max-width:340px;margin:14vh auto}.login form{display:grid}
+.finding{padding:10px 0;border-bottom:1px solid var(--grid)}.finding:last-child{border:0}code{overflow-wrap:anywhere}
