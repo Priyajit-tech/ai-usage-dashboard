@@ -23,3 +23,6 @@ svg{display:block;width:100%;height:auto;overflow:visible}svg text{fill:var(--in
 form{display:flex;flex-wrap:wrap;gap:8px;align-items:end;margin-top:10px}label{display:grid;gap:2px;font-size:13px;color:var(--ink2)}.login{max-width:340px;margin:14vh auto}.login form{display:grid}
 .finding{padding:10px 0;border-bottom:1px solid var(--grid)}.finding:last-child{border:0}code{overflow-wrap:anywhere}
 .tool{white-space:normal;overflow-wrap:anywhere;min-width:300px;max-width:620px;padding-bottom:4px}.tool .agent{border-left:3px solid var(--s7);padding-left:10px;margin:6px 0}.clip{white-space:normal;overflow-wrap:anywhere;min-width:220px;max-width:420px}summary{cursor:pointer;padding:6px 0}.card>.sub+.scroll{margin-top:8px}
+.files{display:grid;gap:8px;margin-top:8px;overflow-wrap:anywhere}.tool .files{border-left:3px solid var(--axis);padding-left:10px}h3{font-size:14px;margin:16px 0 4px}.scroll+button{margin-top:10px}.card>.sub+.more{margin-top:8px}
+.empty{margin-top:10px}.fcell{white-space:normal;overflow-wrap:anywhere;min-width:150px;max-width:420px}
+@media(max-width:600px){.fcell{width:150px}.tool{min-width:200px}td:has(+td>.tool){white-space:normal}}
